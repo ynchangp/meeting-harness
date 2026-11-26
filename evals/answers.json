@@ -1,0 +1,145 @@
+[
+  {
+    "meeting_id": "01",
+    "file": "meetings/01_sprint_planning.md",
+    "meeting_date": "2026-11-02",
+    "action_items": [
+      {"id": "01-1", "task": "결제 API 타임아웃 원인 분석 후 공유", "owner": "이서연", "due": "2026-11-04", "evidence": "서연님이 원인 분석해서 수요일까지 공유해 주세요"},
+      {"id": "01-2", "task": "모바일 장바구니 화면 반응형 버그 수정", "owner": "박지훈", "due": "2026-11-06", "evidence": "이번 주 금요일까지 고치겠습니다"},
+      {"id": "01-3", "task": "회귀 테스트 케이스 업데이트", "owner": "정현우", "due": null, "evidence": "일정은 나중에 말씀드릴게요"},
+      {"id": "01-4", "task": "스프린트 리뷰 일정 팀 채널 공지", "owner": "김민준", "due": "2026-11-03", "evidence": "스프린트 리뷰 일정은 제가 내일 팀 채널에 공지할게요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "그건 지난주 목요일에 이미 배포까지 끝났어요", "trap_type": "이미 완료", "reason": "로그인 버그는 이미 배포 완료됨"},
+      {"evidence": "이번 스프린트엔 안 넣습니다", "trap_type": "제외/보류", "reason": "다크모드는 아이디어일 뿐 이번 스프린트에서 제외"}
+    ]
+  },
+  {
+    "meeting_id": "02",
+    "file": "meetings/02_incident_postmortem.md",
+    "meeting_date": "2026-11-04",
+    "action_items": [
+      {"id": "02-1", "task": "DB 커넥션 풀 사용률 모니터링 알람 추가", "owner": "윤재석", "due": "2026-11-11", "evidence": "다음 주 수요일까지 모니터링 알람 추가하겠습니다"},
+      {"id": "02-2", "task": "결제 장애 포스트모템 문서 작성", "owner": "이서연", "due": "2026-11-06", "evidence": "포스트모템 문서는 서연님이 금요일까지 작성해 주세요"},
+      {"id": "02-3", "task": "고객 사과 공지문 작성 및 게시 (게시 전 오태양 검토)", "owner": "한소희", "due": "2026-11-04", "evidence": "소희님이 오늘 중으로 사과 공지문 작성해서 올려 주세요"},
+      {"id": "02-4", "task": "장애 대응 런북 업데이트", "owner": "윤재석", "due": "2026-11-30", "evidence": "이번 달 안에 제가 업데이트할게요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "지금은 하지 않는 걸로 하죠", "trap_type": "기각", "reason": "DB 교체 제안은 범위 밖이라 기각됨"}
+    ]
+  },
+  {
+    "meeting_id": "03",
+    "file": "meetings/03_feature_planning.md",
+    "meeting_date": "2026-11-09",
+    "action_items": [
+      {"id": "03-1", "task": "추천 위젯 와이어프레임 3안 제작 및 공유", "owner": "최유나", "due": "2026-11-13", "evidence": "와이어프레임 3안 만들어서 이번 주 금요일에 보여 드릴게요"},
+      {"id": "03-2", "task": "기존 추천 API 사용 가능 여부 검토", "owner": "이서연", "due": "2026-11-11", "evidence": "서연님이 기존 API로 가능한지 검토해서 수요일까지 알려 주세요"},
+      {"id": "03-3", "task": "사용자 인터뷰 대상자 5명 섭외", "owner": "한소희", "due": null, "evidence": "인터뷰할 분들 다섯 명 정도 제가 섭외해 볼게요"},
+      {"id": "03-4", "task": "경쟁사 추천 영역 사례 조사 및 공유", "owner": "김민준", "due": "2026-11-12", "evidence": "조사해서 목요일에 공유하겠습니다"}
+    ],
+    "should_not_extract": [
+      {"evidence": "그건 출시하고 나서 다시 얘기해요", "trap_type": "제외/보류", "reason": "A/B 테스트는 출시 후 재논의로 보류"}
+    ]
+  },
+  {
+    "meeting_id": "04",
+    "file": "meetings/04_marketing_campaign.md",
+    "meeting_date": "2026-11-10",
+    "action_items": [
+      {"id": "04-1", "task": "연말 프로모션 배너 시안 제작", "owner": "최유나", "due": "2026-11-17", "evidence": "그럼 다음 주 화요일까지 부탁드려요"},
+      {"id": "04-2", "task": "쿠폰 발급 기능 QA", "owner": "정현우", "due": "2026-11-20", "evidence": "20일 금요일까지 테스트 끝내겠습니다"},
+      {"id": "04-3", "task": "보도자료 초안 작성", "owner": "한소희", "due": "2026-11-16", "evidence": "보도자료 초안은 제가 다음 주 월요일까지 쓸게요"},
+      {"id": "04-4", "task": "프로모션 예산 승인 요청 (본부장 보고)", "owner": "오태양", "due": "2026-11-12", "evidence": "예산 승인은 제가 목요일까지 본부장님께 올리겠습니다"}
+    ],
+    "should_not_extract": [
+      {"evidence": "인플루언서는 이번 캠페인에선 하지 않는 걸로 하죠", "trap_type": "기각", "reason": "예산 문제로 인플루언서 협업 제외"},
+      {"evidence": "예산 승인 결과 보고 다시 정하죠", "trap_type": "제외/보류", "reason": "SNS 이벤트는 결정 보류, 담당자 없음"}
+    ]
+  },
+  {
+    "meeting_id": "05",
+    "file": "meetings/05_customer_issue_stt.md",
+    "meeting_date": "2026-11-12",
+    "action_items": [
+      {"id": "05-1", "task": "환불 지연 고객 3명 개별 연락 및 상황 설명", "owner": "한소희", "due": "2026-11-12", "evidence": "소희님이 오늘 중으로 개별 연락 좀 드려 주세요"},
+      {"id": "05-2", "task": "환불 배치 실패 로그 확인 후 공유", "owner": "이서연", "due": "2026-11-13", "evidence": "내일 오전까지는 로그 확인해서 말씀드릴게요"},
+      {"id": "05-3", "task": "CS 매크로 답변의 환불 기간 안내 수정", "owner": "김민준", "due": "2026-11-16", "evidence": "그건 제가 고칠게요 다음 주 월요일까지"},
+      {"id": "05-4", "task": "마이페이지 환불 상태 표시 개선 (다음 스프린트)", "owner": "박지훈", "due": null, "evidence": "그건 지훈님이 다음 스프린트에 넣어서 해 주세요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "그건 필요 없을 것 같아요", "trap_type": "불필요 결론", "reason": "법무팀 문의는 불필요하다고 결론"}
+    ]
+  },
+  {
+    "meeting_id": "06",
+    "file": "meetings/06_okr_review.md",
+    "meeting_date": "2026-11-16",
+    "action_items": [
+      {"id": "06-1", "task": "결제 전환율 대시보드 최신 데이터로 업데이트", "owner": "김민준", "due": "2026-11-20", "evidence": "이번 주 금요일까지 대시보드 업데이트하겠습니다"},
+      {"id": "06-2", "task": "페이지 로딩 속도 개선 계획서 작성", "owner": "박지훈", "due": "2026-11-23", "evidence": "개선 계획서를 다음 주 월요일까지 써 오겠습니다"},
+      {"id": "06-3", "task": "미달 KR 원인 정리 및 공유", "owner": "오태양", "due": null, "evidence": "제가 원인 정리해서 공유할게요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "서버 응답 시간은 목표 달성했어요", "trap_type": "이미 완료", "reason": "현황 보고일 뿐 할 일 아님"},
+      {"evidence": "그건 12월에 따로 시간 잡아서 얘기하죠", "trap_type": "제외/보류", "reason": "1분기 OKR은 추후 논의, 담당자와 구체 행동 미정"}
+    ]
+  },
+  {
+    "meeting_id": "07",
+    "file": "meetings/07_security_review.md",
+    "meeting_date": "2026-11-18",
+    "action_items": [
+      {"id": "07-1", "task": "결제 도메인 SSL 인증서 갱신", "owner": "윤재석", "due": "2026-11-20", "evidence": "이번 주 금요일까지 갱신하겠습니다"},
+      {"id": "07-2", "task": "퇴사자 계정 권한 회수 점검 (인사팀 협업)", "owner": "오태양", "due": "2026-11-25", "evidence": "그럼 그건 제가 인사팀이랑 같이 할게요"},
+      {"id": "07-3", "task": "취약점 있는 라이브러리 2개 업데이트 및 패치", "owner": "이서연", "due": "2026-11-27", "evidence": "다음 주 금요일까지 업데이트하고 패치하겠습니다"},
+      {"id": "07-4", "task": "다음 달 보안 교육 일정 팀 공지", "owner": "김민준", "due": "2026-11-19", "evidence": "보안 교육 일정은 제가 내일 팀에 공지할게요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "재석님이 해 주실 수 있어요?", "trap_type": "담당자 변경", "reason": "권한 회수 점검 담당은 윤재석이 아니라 오태양으로 변경됨"},
+      {"evidence": "그건 보안팀에서 결정하는 사안이라 우리가 할 건 없어요", "trap_type": "타 부서 소관", "reason": "2단계 인증 도입은 보안팀 결정 사항"}
+    ]
+  },
+  {
+    "meeting_id": "08",
+    "file": "meetings/08_design_review.md",
+    "meeting_date": "2026-11-19",
+    "action_items": [
+      {"id": "08-1", "task": "결제 화면 버튼 색 대비 수정 시안 전달", "owner": "최유나", "due": "2026-11-20", "evidence": "내일까지 수정한 시안 드리겠습니다"},
+      {"id": "08-2", "task": "새 아이콘 세트 적용", "owner": "박지훈", "due": null, "evidence": "새 아이콘 세트는 시안 나오면 제가 적용할게요"},
+      {"id": "08-3", "task": "디자인 시스템 컴포넌트 문서화", "owner": "최유나", "due": "2026-11-30", "evidence": "컴포넌트 문서화는 제가 이번 달 말까지 할게요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "그럼 폰트는 그대로 갑시다", "trap_type": "기각", "reason": "폰트 변경은 리스크로 기각"},
+      {"evidence": "제가 정리해 볼까요?", "trap_type": "담당자 변경", "reason": "박지훈이 제안 후 스스로 철회, 문서화 담당은 최유나"}
+    ]
+  },
+  {
+    "meeting_id": "09",
+    "file": "meetings/09_hiring.md",
+    "meeting_date": "2026-11-23",
+    "action_items": [
+      {"id": "09-1", "task": "백엔드 채용 공고 내용 수정", "owner": "오태양", "due": "2026-11-25", "evidence": "수요일까지 제가 수정하겠습니다"},
+      {"id": "09-2", "task": "1차 면접 질문지 새로 작성", "owner": "이서연", "due": "2026-11-26", "evidence": "목요일까지 새로 만들게요"},
+      {"id": "09-3", "task": "서류 통과 후보자 2명 면접 일정 조율", "owner": "김민준", "due": "2026-11-24", "evidence": "면접 일정은 제가 내일 조율하겠습니다"},
+      {"id": "09-4", "task": "과제 전형 채점 기준표 작성", "owner": "박지훈", "due": "2026-11-27", "evidence": "기준표를 제가 이번 주 금요일까지 만들어 볼게요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "우리가 따로 할 건 없습니다", "trap_type": "타 부서 소관", "reason": "추천 보너스 제도는 인사팀 소관이며 이미 검토 중"}
+    ]
+  },
+  {
+    "meeting_id": "10",
+    "file": "meetings/10_retrospective.md",
+    "meeting_date": "2026-11-25",
+    "action_items": [
+      {"id": "10-1", "task": "스탠드업 15분 타임박스 팀 채널 공지", "owner": "김민준", "due": "2026-11-25", "evidence": "오늘 중으로 제가 팀 채널에 공지할게요"},
+      {"id": "10-2", "task": "코드리뷰 가이드 문서 초안 작성", "owner": "이서연", "due": "2026-12-04", "evidence": "다음 주 금요일까지 초안 올릴게요"},
+      {"id": "10-3", "task": "배포 체크리스트 자동화 스크립트 작성", "owner": "윤재석", "due": null, "evidence": "스크립트로 자동화해 볼게요"},
+      {"id": "10-4", "task": "회고 내용 정리 및 공유", "owner": "정현우", "due": "2026-11-25", "evidence": "오늘 회고 내용은 제가 정리해서 이따 공유할게요"}
+    ],
+    "should_not_extract": [
+      {"evidence": "의견이 갈리니까 다음 회고 때 다시 얘기하죠", "trap_type": "제외/보류", "reason": "금요일 오후 배포 금지는 결정되지 않음"}
+    ]
+  }
+]
